@@ -12,4 +12,3 @@ test('rejects notes longer than 500 characters', async () => {
   const response = await request(app).post('/api/notes').send({ content: 'x'.repeat(501) });
   assert.equal(response.status, 400);
 });
-test('demonstration: broken assertion', () => assert.equal(1, 2));
