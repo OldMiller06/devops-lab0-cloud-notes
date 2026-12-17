@@ -6,3 +6,5 @@ node_modules
 lab1-nginx
 lab2-docker
 *.log
+.github
+lab3-cicd
